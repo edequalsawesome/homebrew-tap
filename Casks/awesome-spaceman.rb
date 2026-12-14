@@ -1,6 +1,6 @@
 cask "awesome-spaceman" do
-  version "0.3.11"
-  sha256 "3a0198730a7081c5db91a93d3f09394b2abae52a4c3aa6924bc92e93bf07e1cc"
+  version "0.3.12"
+  sha256 "d941b016724682ca361f5779910fed2604cce9736a5cdf38327e6ef7d58f6864"
 
   url "https://github.com/edequalsawesome/spaceman/releases/download/awesome-v#{version}/Awesome-Spaceman-#{version}-arm64.zip"
   name "Awesome Spaceman"
